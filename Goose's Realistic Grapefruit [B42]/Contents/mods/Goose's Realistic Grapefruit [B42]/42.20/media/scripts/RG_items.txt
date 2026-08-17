@@ -1,0 +1,49 @@
+module Base 
+{
+	item Grapefruit
+    {
+        DisplayCategory = Food,
+        ItemType = base:food,
+        Weight = 0.3,
+        Icon = Grapefruit,
+        EvolvedRecipe = Salad:10;FruitSalad:10;Pancakes:10;Muffin:10,
+        FoodType = Fruits,
+        DaysFresh = 6,
+        DaysTotallyRotten = 8,
+        HungerChange = -20.0,
+        ThirstChange = -50.0,
+		UnhappyChange = 20,
+        Calories = 15.0,
+        Carbohydrates = 101.11,
+        Lipids = 3.78,
+        Proteins = 17.56,
+        CustomEatSound = EatingFruit,
+        StaticModel = Grapefruit_Eat,
+        WorldStaticModel = Grapefruit_Ground,
+    }
+}
+
+module RealisticGrapefruit
+{
+	item GrapefruitSugar
+    {
+        DisplayCategory = Food,
+        ItemType = base:food,
+        Weight = 0.32,
+        Icon = Grapefruit,
+        EvolvedRecipe = Salad:10;FruitSalad:10;Pancakes:10;Muffin:10,
+        FoodType = Fruits,
+        DaysFresh = 6,
+        DaysTotallyRotten = 8,
+        HungerChange = -20.0,
+        ThirstChange = -50.0,
+		UnhappyChange = -20,
+        Calories = 25.0,
+        Carbohydrates = 121.11,
+        Lipids = 3.78,
+        Proteins = 17.56,
+        CustomEatSound = EatingFruit,
+        StaticModel = Grapefruit_Eat,
+        WorldStaticModel = Grapefruit_Ground,
+    }
+}

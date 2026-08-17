@@ -1,0 +1,19 @@
+module RealisticGrapefruit
+{
+    craftRecipe PutSugarOnGrapefruit 
+    {
+        timedAction = Making,
+        time = 15,
+        Tags = InHandCraft;CanBeDoneInDark,
+        xpAward = Cooking:5,
+        inputs
+        {
+            item 1 [Base.Grapefruit] mode:destroy,
+            item 1 tags[base:sugar],
+        }
+        outputs
+        {
+            item 1 RealisticGrapefruit.GrapefruitSugar,
+        }
+    }
+}
